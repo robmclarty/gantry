@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# test output
+coverage/
+.vitest-cache/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# claude-specific local settings
+.claude/settings.local.json
+.fallow/
+
+# gantry task state — per-task runtime state under .gantry/task/<id>/
+.gantry/
+
+# external harness task state (see docs/scaffold.md)
+.trailhead/

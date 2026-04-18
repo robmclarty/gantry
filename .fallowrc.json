@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/fallow-rs/fallow/main/schema.json",
+  "entry": [
+    "src/index.{ts,tsx,js,jsx}",
+    "src/main.{ts,tsx,js,jsx}"
+  ],
+  "ignorePatterns": [
+    "templates/**",
+    "tools/scaffold/templates/**"
+  ],
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*",
+      "packages/config",
+      "tools/*"
+    ]
+  },
+  "rules": {
+    "unused-dependencies": "warn"
+  },
+  "duplicates": {
+    "ignore": [
+      "tools/scaffold/app.ts",
+      "tools/scaffold/package.ts",
+      "tools/scaffold/shared.ts"
+    ]
+  }
+}
